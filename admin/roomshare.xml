@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="5.0" method="upgrade">
+    <name>COM_ROOMSHARE</name>
+    <author>Dimitris</author>
+    <creationDate>August 2025</creationDate>
+    <copyright>Copyright (C) 2025 Dimitris. All rights reserved.</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <authorEmail>your@email.com</authorEmail>
+    <authorUrl>https://yourwebsite.com</authorUrl>
+    <version>1.0.0</version>
+    <description>COM_ROOMSHARE_DESC</description>
+
+    <!-- Admin Files -->
+    <administration>
+        <menu>COM_ROOMSHARE</menu>
+        <files folder="admin">
+            <filename>access.xml</filename>
+            <filename>config.xml</filename>
+            <folder>services</folder>
+            <folder>src</folder>
+            <folder>tmpl</folder>
+            <folder>sql</folder>
+            <folder>language</folder>
+        </files>
+        
+        <!-- Languages -->
+        <languages folder="admin/language">
+            <language tag="el-GR">el-GR/com_roomshare.ini</language>
+            <language tag="el-GR">el-GR/com_roomshare.sys.ini</language>
+        </languages>
+        
+        <!-- SQL Install -->
+        <sql>
+            <file driver="mysql" charset="utf8">sql/install.mysql.utf8.sql</file>
+        </sql>
+        
+        <!-- SQL Uninstall -->
+        <uninstall>
+            <sql>
+                <file driver="mysql" charset="utf8">sql/uninstall.mysql.utf8.sql</file>
+            </sql>
+        </uninstall>
+    </administration>
+
+    <!-- Site Files -->
+    <files folder="site">
+    <filename>router.php</filename>
+    <folder>src</folder>
+    <folder>tmpl</folder>
+    <folder>language</folder>
+    </files>
+
+    <!-- Media Files -->
+    <media folder="media" destination="com_roomshare">
+        <folder>css</folder>
+        <folder>js</folder>
+    </media>
+
+    <!-- Namespace -->
+    <namespace path="src">Joomla\Component\Roomshare</namespace>
+
+    <!-- Update Servers -->
+    <updateservers>
+        <server type="extension" priority="1" name="RoomShare Updates">
+            https://yoursite.com/updates/roomshare.xml
+        </server>
+    </updateservers>
+</extension>

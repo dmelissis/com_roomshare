@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+    <layout title="COM_ROOMSHARE_MENU_LISTING_VIEW_DEFAULT_TITLE">
+        <help
+            key="JHELP_MENUS_MENU_ITEM_ROOMSHARE_LISTING" />
+        <message>
+            COM_ROOMSHARE_MENU_LISTING_VIEW_DEFAULT_DESC
+        </message>
+    </layout>
+    
+    <!-- Request Variables -->
+    <fields name="request">
+        <fieldset name="request"
+            addfieldpath="/administrator/components/com_roomshare/models/fields">
+            
+            <field
+                name="id"
+                type="modal_listing"
+                label="COM_ROOMSHARE_FIELD_SELECT_LISTING_LABEL"
+                description="COM_ROOMSHARE_FIELD_SELECT_LISTING_DESC"
+                required="true" />
+                
+        </fieldset>
+    </fields>
+    
+    <!-- Parameters -->
+    <fields name="params">
+        <!-- Display Parameters -->
+        <fieldset name="display" label="COM_ROOMSHARE_FIELDSET_DISPLAY_OPTIONS">
+            
+            <field
+                name="show_contact_form"
+                type="radio"
+                default="1"
+                label="COM_ROOMSHARE_FIELD_SHOW_CONTACT_FORM_LABEL"
+                description="COM_ROOMSHARE_FIELD_SHOW_CONTACT_FORM_DESC"
+                class="btn-group btn-group-yesno">
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            
+            <field
+                name="show_member_details"
+                type="radio"
+                default="1"
+                label="COM_ROOMSHARE_FIELD_SHOW_MEMBER_DETAILS_LABEL"
+                description="COM_ROOMSHARE_FIELD_SHOW_MEMBER_DETAILS_DESC"
+                class="btn-group btn-group-yesno">
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            
+            <field
+                name="show_share_buttons"
+                type="radio"
+                default="1"
+                label="COM_ROOMSHARE_FIELD_SHOW_SHARE_BUTTONS_LABEL"
+                description="COM_ROOMSHARE_FIELD_SHOW_SHARE_BUTTONS_DESC"
+                class="btn-group btn-group-yesno">
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            
+            <field
+                name="show_related_listings"
+                type="radio"
+                default="1"
+                label="COM_ROOMSHARE_FIELD_SHOW_RELATED_LABEL"
+                description="COM_ROOMSHARE_FIELD_SHOW_RELATED_DESC"
+                class="btn-group btn-group-yesno">
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            
+            <field
+                name="related_listings_count"
+                type="number"
+                default="4"
+                label="COM_ROOMSHARE_FIELD_RELATED_COUNT_LABEL"
+                description="COM_ROOMSHARE_FIELD_RELATED_COUNT_DESC"
+                min="1"
+                max="12"
+                step="1"
+                showon="show_related_listings:1" />
+                
+        </fieldset>
+        
+    </fields>
+</metadata>

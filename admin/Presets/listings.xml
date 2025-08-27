@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+    <layout title="COM_ROOMSHARE_MENU_LISTINGS_VIEW_DEFAULT_TITLE">
+        <help
+            key="JHELP_MENUS_MENU_ITEM_ROOMSHARE_LISTINGS" />
+        <message>
+            COM_ROOMSHARE_MENU_LISTINGS_VIEW_DEFAULT_DESC
+        </message>
+    </layout>
+    
+    <!-- Request Variables -->
+    <fields name="request">
+        <fieldset name="request"
+            addfieldpath="/administrator/components/com_roomshare/models/fields">
+            
+            <field
+                name="id"
+                type="modal_listing"
+                label="COM_ROOMSHARE_FIELD_SELECT_LISTINGS_LABEL"
+                description="COM_ROOMSHARE_FIELD_SELECT_LISTINGS_DESC" />
+                
+        </fieldset>
+    </fields>
+    
+    <!-- Parameters -->
+    <fields name="params">
+        <!-- Layout Parameters -->
+        <fieldset name="basic" label="COM_ROOMSHARE_FIELDSET_LAYOUT_OPTIONS">
+            
+            <field
+                name="num_listings"
+                type="number"
+                default="10"
+                label="COM_ROOMSHARE_FIELD_NUM_LISTINGS_LABEL"
+                description="COM_ROOMSHARE_FIELD_NUM_LISTINGS_DESC"
+                min="1"
+                max="100"
+                step="1" />
+                
+            <field
+                name="show_search"
+                type="radio"
+                default="1"
+                label="COM_ROOMSHARE_FIELD_SHOW_SEARCH_LABEL"
+                description="COM_ROOMSHARE_FIELD_SHOW_SEARCH_DESC"
+                class="btn-group btn-group-yesno">
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            
+            <field
+                name="show_filters"
+                type="radio"
+                default="1"
+                label="COM_ROOMSHARE_FIELD_SHOW_FILTERS_LABEL"
+                description="COM_ROOMSHARE_FIELD_SHOW_FILTERS_DESC"
+                class="btn-group btn-group-yesno">
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            
+            <field
+                name="default_ordering"
+                type="list"
+                default="created DESC"
+                label="COM_ROOMSHARE_FIELD_DEFAULT_ORDERING_LABEL"
+                description="COM_ROOMSHARE_FIELD_DEFAULT_ORDERING_DESC">
+                <option value="created DESC">COM_ROOMSHARE_NEWEST_FIRST</option>
+                <option value="created ASC">COM_ROOMSHARE_OLDEST_FIRST</option>
+                <option value="price ASC">COM_ROOMSHARE_PRICE_LOW_HIGH</option>
+                <option value="price DESC">COM_ROOMSHARE_PRICE_HIGH_LOW</option>
+                <option value="title ASC">COM_ROOMSHARE_TITLE_A_Z</option>
+                <option value="title DESC">COM_ROOMSHARE_TITLE_Z_A</option>
+            </field>
+            
+            <field
+                name="show_hero"
+                type="radio"
+                default="1"
+                label="COM_ROOMSHARE_FIELD_SHOW_HERO_LABEL"
+                description="COM_ROOMSHARE_FIELD_SHOW_HERO_DESC"
+                class="btn-group btn-group-yesno">
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            
+        </fieldset>
+        
+        <!-- Display Parameters -->
+        <fieldset name="display" label="COM_ROOMSHARE_FIELDSET_DISPLAY_OPTIONS">
+            
+            <field
+                name="show_member_info"
+                type="radio"
+                default="1"
+                label="COM_ROOMSHARE_FIELD_SHOW_MEMBER_INFO_LABEL"
+                description="COM_ROOMSHARE_FIELD_SHOW_MEMBER_INFO_DESC"
+                class="btn-group btn-group-yesno">
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            
+            <field
+                name="show_price"
+                type="radio"
+                default="1"
+                label="COM_ROOMSHARE_FIELD_SHOW_PRICE_LABEL"
+                description="COM_ROOMSHARE_FIELD_SHOW_PRICE_DESC"
+                class="btn-group btn-group-yesno">
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            
+            <field
+                name="show_availability"
+                type="radio"
+                default="1"
+                label="COM_ROOMSHARE_FIELD_SHOW_AVAILABILITY_LABEL"
+                description="COM_ROOMSHARE_FIELD_SHOW_AVAILABILITY_DESC"
+                class="btn-group btn-group-yesno">
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            
+            <field
+                name="truncate_description"
+                type="number"
+                default="120"
+                label="COM_ROOMSHARE_FIELD_TRUNCATE_DESC_LABEL"
+                description="COM_ROOMSHARE_FIELD_TRUNCATE_DESC_DESC"
+                min="50"
+                max="500"
+                step="10" />
+                
+        </fieldset>
+        
+        <!-- SEO Parameters -->
+        <fieldset name="seo" label="COM_ROOMSHARE_FIELDSET_SEO_OPTIONS">
+            
+            <field
+                name="page_title"
+                type="text"
+                label="COM_ROOMSHARE_FIELD_PAGE_TITLE_LABEL"
+                description="COM_ROOMSHARE_FIELD_PAGE_TITLE_DESC"
+                size="50" />
+                
+            <field
+                name="meta_description"
+                type="textarea"
+                label="COM_ROOMSHARE_FIELD_META_DESC_LABEL"
+                description="COM_ROOMSHARE_FIELD_META_DESC_DESC"
+                rows="3"
+                cols="50" />
+                
+            <field
+                name="meta_keywords"
+                type="text"
+                label="COM_ROOMSHARE_FIELD_META_KEYWORDS_LABEL"
+                description="COM_ROOMSHARE_FIELD_META_KEYWORDS_DESC"
+                size="50" />
+                
+        </fieldset>
+        
+    </fields>
+</metadata>

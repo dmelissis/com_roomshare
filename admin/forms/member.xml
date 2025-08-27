@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fieldset name="details" label="COM_ROOMSHARE_MEMBER_DETAILS">
+        
+        <field
+            name="id"
+            type="hidden"
+        />
+        
+        <field
+            name="user_id"
+            type="user"
+            label="COM_ROOMSHARE_FIELD_USER_LABEL"
+            description="COM_ROOMSHARE_FIELD_USER_DESC"
+            required="true"
+        />
+        
+        <field
+            name="full_name"
+            type="text"
+            label="COM_ROOMSHARE_FIELD_FULL_NAME_LABEL"
+            description="COM_ROOMSHARE_FIELD_FULL_NAME_DESC"
+            size="40"
+            required="true"
+            maxlength="255"
+        />
+        
+        <!-- NEW: EMAIL FIELD -->
+        <field
+            name="email"
+            type="email"
+            label="COM_ROOMSHARE_FIELD_EMAIL_LABEL"
+            description="COM_ROOMSHARE_FIELD_EMAIL_DESC"
+            size="40"
+            maxlength="255"
+            validate="email"
+            hint="user@example.com"
+        />
+        
+        <field
+            name="phone"
+            type="tel"
+            label="COM_ROOMSHARE_FIELD_PHONE_LABEL"
+            description="COM_ROOMSHARE_FIELD_PHONE_DESC"
+            size="20"
+            maxlength="50"
+        />
+        
+        <field
+            name="age"
+            type="number"
+            label="COM_ROOMSHARE_FIELD_AGE_LABEL"
+            description="COM_ROOMSHARE_FIELD_AGE_DESC"
+            min="18"
+            max="100"
+            step="1"
+        />
+        
+        <field
+            name="occupation"
+            type="text"
+            label="COM_ROOMSHARE_FIELD_OCCUPATION_LABEL"
+            description="COM_ROOMSHARE_FIELD_OCCUPATION_DESC"
+            size="40"
+            maxlength="255"
+        />
+        
+        <field
+            name="bio"
+            type="textarea"
+            label="COM_ROOMSHARE_FIELD_BIO_LABEL"
+            description="COM_ROOMSHARE_FIELD_BIO_DESC"
+            rows="5"
+            cols="40"
+        />
+        
+        <!-- NEW: PROFILE IMAGE FIELD -->
+        <field
+            name="profile_image"
+            type="file"
+            label="COM_ROOMSHARE_FIELD_PROFILE_IMAGE_LABEL"
+            description="COM_ROOMSHARE_FIELD_PROFILE_IMAGE_DESC"
+            accept="image/jpeg,image/jpg,image/png,image/webp"
+            size="40"
+            class="form-control"
+        />
+        
+        <!-- Profile Image Preview (if exists) -->
+        <field
+            name="current_profile_image"
+            type="text"
+            label="COM_ROOMSHARE_FIELD_CURRENT_IMAGE_LABEL"
+            readonly="true"
+            class="form-control-plaintext"
+        />
+        
+        <field
+            name="preferences"
+            type="textarea"
+            label="COM_ROOMSHARE_FIELD_PREFERENCES_LABEL"
+            description="COM_ROOMSHARE_FIELD_PREFERENCES_DESC"
+            rows="3"
+            cols="40"
+        />
+        
+        <field
+            name="verified"
+            type="radio"
+            label="COM_ROOMSHARE_FIELD_VERIFIED_LABEL"
+            description="COM_ROOMSHARE_FIELD_VERIFIED_DESC"
+            default="0"
+            class="btn-group btn-group-yesno"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        
+        <field
+            name="rating"
+            type="number"
+            label="COM_ROOMSHARE_FIELD_RATING_LABEL"
+            description="COM_ROOMSHARE_FIELD_RATING_DESC"
+            min="0"
+            max="5"
+            step="0.1"
+            default="0.00"
+        />
+        
+        <field
+            name="total_reviews"
+            type="number"
+            label="COM_ROOMSHARE_FIELD_TOTAL_REVIEWS_LABEL"
+            description="COM_ROOMSHARE_FIELD_TOTAL_REVIEWS_DESC"
+            min="0"
+            default="0"
+            readonly="true"
+        />
+        
+        <field
+            name="status"
+            type="list"
+            label="COM_ROOMSHARE_FIELD_STATUS_LABEL"
+            description="COM_ROOMSHARE_FIELD_STATUS_DESC"
+            default="active"
+            required="true"
+        >
+            <option value="active">COM_ROOMSHARE_STATUS_ACTIVE</option>
+            <option value="inactive">COM_ROOMSHARE_STATUS_INACTIVE</option>
+            <option value="suspended">COM_ROOMSHARE_STATUS_SUSPENDED</option>
+        </field>
+        
+    </fieldset>
+    
+    <fieldset name="publishing" label="JGLOBAL_FIELDSET_PUBLISHING">
+        
+        <field
+            name="created"
+            type="calendar"
+            label="JGLOBAL_FIELD_CREATED_LABEL"
+            description="JGLOBAL_FIELD_CREATED_DESC"
+            size="22"
+            format="%Y-%m-%d %H:%M:%S"
+            filter="user_utc"
+            readonly="true"
+        />
+        
+        <field
+            name="modified"
+            type="calendar"
+            label="JGLOBAL_FIELD_MODIFIED_LABEL"
+            description="JGLOBAL_FIELD_MODIFIED_DESC"
+            size="22"
+            format="%Y-%m-%d %H:%M:%S"
+            filter="user_utc"
+            readonly="true"
+        />
+        
+    </fieldset>
+</form>

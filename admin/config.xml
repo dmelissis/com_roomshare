@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <fieldset name="general" label="COM_ROOMSHARE_CONFIG_GENERAL_LABEL" description="COM_ROOMSHARE_CONFIG_GENERAL_DESC">
+        
+        <field
+            name="default_currency"
+            type="list"
+            label="COM_ROOMSHARE_CONFIG_DEFAULT_CURRENCY_LABEL"
+            description="COM_ROOMSHARE_CONFIG_DEFAULT_CURRENCY_DESC"
+            default="EUR"
+        >
+            <option value="EUR">€ Euro</option>
+            <option value="USD">$ Dollar</option>
+            <option value="GBP">£ Pound</option>
+        </field>
+
+        <field
+            name="currency_position"
+            type="radio"
+            label="COM_ROOMSHARE_CONFIG_CURRENCY_POSITION_LABEL"
+            description="COM_ROOMSHARE_CONFIG_CURRENCY_POSITION_DESC"
+            class="btn-group btn-group-yesno"
+            default="before"
+        >
+            <option value="before">COM_ROOMSHARE_CONFIG_CURRENCY_BEFORE</option>
+            <option value="after">COM_ROOMSHARE_CONFIG_CURRENCY_AFTER</option>
+        </field>
+
+        <field
+            name="auto_approve_listings"
+            type="radio"
+            label="COM_ROOMSHARE_CONFIG_AUTO_APPROVE_LISTINGS_LABEL"
+            description="COM_ROOMSHARE_CONFIG_AUTO_APPROVE_LISTINGS_DESC"
+            class="btn-group btn-group-yesno"
+            default="1"
+        >
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+        <field
+            name="auto_approve_members"
+            type="radio"
+            label="COM_ROOMSHARE_CONFIG_AUTO_APPROVE_MEMBERS_LABEL"
+            description="COM_ROOMSHARE_CONFIG_AUTO_APPROVE_MEMBERS_DESC"
+            class="btn-group btn-group-yesno"
+            default="0"
+        >
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+        <field
+            name="listings_per_page"
+            type="number"
+            label="COM_ROOMSHARE_CONFIG_LISTINGS_PER_PAGE_LABEL"
+            description="COM_ROOMSHARE_CONFIG_LISTINGS_PER_PAGE_DESC"
+            default="12"
+            min="1"
+            max="50"
+        />
+
+        <field
+            name="members_per_page"
+            type="number"
+            label="COM_ROOMSHARE_CONFIG_MEMBERS_PER_PAGE_LABEL"
+            description="COM_ROOMSHARE_CONFIG_MEMBERS_PER_PAGE_DESC"
+            default="20"
+            min="1"
+            max="100"
+        />
+
+    </fieldset>
+
+    <fieldset name="email" label="COM_ROOMSHARE_CONFIG_EMAIL_LABEL" description="COM_ROOMSHARE_CONFIG_EMAIL_DESC">
+        
+        <field
+            name="enable_email_notifications"
+            type="radio"
+            label="COM_ROOMSHARE_CONFIG_ENABLE_EMAIL_NOTIFICATIONS_LABEL"
+            description="COM_ROOMSHARE_CONFIG_ENABLE_EMAIL_NOTIFICATIONS_DESC"
+            class="btn-group btn-group-yesno"
+            default="1"
+        >
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+        <field
+            name="admin_email"
+            type="email"
+            label="COM_ROOMSHARE_CONFIG_ADMIN_EMAIL_LABEL"
+            description="COM_ROOMSHARE_CONFIG_ADMIN_EMAIL_DESC"
+        />
+
+        <field
+            name="email_new_listing"
+            type="radio"
+            label="COM_ROOMSHARE_CONFIG_EMAIL_NEW_LISTING_LABEL"
+            description="COM_ROOMSHARE_CONFIG_EMAIL_NEW_LISTING_DESC"
+            class="btn-group btn-group-yesno"
+            default="1"
+        >
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+        <field
+            name="email_new_member"
+            type="radio"
+            label="COM_ROOMSHARE_CONFIG_EMAIL_NEW_MEMBER_LABEL"
+            description="COM_ROOMSHARE_CONFIG_EMAIL_NEW_MEMBER_DESC"
+            class="btn-group btn-group-yesno"
+            default="1"
+        >
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+        <field
+            name="email_verification"
+            type="radio"
+            label="COM_ROOMSHARE_CONFIG_EMAIL_VERIFICATION_LABEL"
+            description="COM_ROOMSHARE_CONFIG_EMAIL_VERIFICATION_DESC"
+            class="btn-group btn-group-yesno"
+            default="1"
+        >
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+    </fieldset>
+
+    <fieldset name="images" label="COM_ROOMSHARE_CONFIG_IMAGES_LABEL" description="COM_ROOMSHARE_CONFIG_IMAGES_DESC">
+        
+        <field
+            name="max_image_size"
+            type="number"
+            label="COM_ROOMSHARE_CONFIG_MAX_IMAGE_SIZE_LABEL"
+            description="COM_ROOMSHARE_CONFIG_MAX_IMAGE_SIZE_DESC"
+            default="2048"
+            min="100"
+            max="10240"
+        />
+
+        <field
+            name="allowed_image_types"
+            type="checkboxes"
+            label="COM_ROOMSHARE_CONFIG_ALLOWED_IMAGE_TYPES_LABEL"
+            description="COM_ROOMSHARE_CONFIG_ALLOWED_IMAGE_TYPES_DESC"
+            default="jpg,jpeg,png,webp"
+        >
+            <option value="jpg">JPG</option>
+            <option value="jpeg">JPEG</option>
+            <option value="png">PNG</option>
+            <option value="webp">WebP</option>
+            <option value="gif">GIF</option>
+        </field>
+
+        <field
+            name="resize_images"
+            type="radio"
+            label="COM_ROOMSHARE_CONFIG_RESIZE_IMAGES_LABEL"
+            description="COM_ROOMSHARE_CONFIG_RESIZE_IMAGES_DESC"
+            class="btn-group btn-group-yesno"
+            default="1"
+        >
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+        <field
+            name="max_image_width"
+            type="number"
+            label="COM_ROOMSHARE_CONFIG_MAX_IMAGE_WIDTH_LABEL"
+            description="COM_ROOMSHARE_CONFIG_MAX_IMAGE_WIDTH_DESC"
+            default="1200"
+            min="200"
+            max="4000"
+        />
+
+        <field
+            name="max_image_height"
+            type="number"
+            label="COM_ROOMSHARE_CONFIG_MAX_IMAGE_HEIGHT_LABEL"
+            description="COM_ROOMSHARE_CONFIG_MAX_IMAGE_HEIGHT_DESC"
+            default="800"
+            min="200"
+            max="4000"
+        />
+
+    </fieldset>
+
+    <fieldset name="advanced" label="COM_ROOMSHARE_CONFIG_ADVANCED_LABEL" description="COM_ROOMSHARE_CONFIG_ADVANCED_DESC">
+        
+        <field
+            name="enable_ratings"
+            type="radio"
+            label="COM_ROOMSHARE_CONFIG_ENABLE_RATINGS_LABEL"
+            description="COM_ROOMSHARE_CONFIG_ENABLE_RATINGS_DESC"
+            class="btn-group btn-group-yesno"
+            default="1"
+        >
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+        <field
+            name="enable_claims"
+            type="radio"
+            label="COM_ROOMSHARE_CONFIG_ENABLE_CLAIMS_LABEL"
+            description="COM_ROOMSHARE_CONFIG_ENABLE_CLAIMS_DESC"
+            class="btn-group btn-group-yesno"
+            default="1"
+        >
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+        <field
+            name="enable_frontend"
+            type="radio"
+            label="COM_ROOMSHARE_CONFIG_ENABLE_FRONTEND_LABEL"
+            description="COM_ROOMSHARE_CONFIG_ENABLE_FRONTEND_DESC"
+            class="btn-group btn-group-yesno"
+            default="1"
+        >
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+        <field
+            name="debug_mode"
+            type="radio"
+            label="COM_ROOMSHARE_CONFIG_DEBUG_MODE_LABEL"
+            description="COM_ROOMSHARE_CONFIG_DEBUG_MODE_DESC"
+            class="btn-group btn-group-yesno"
+            default="0"
+        >
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+        <field
+            name="cache_enabled"
+            type="radio"
+            label="COM_ROOMSHARE_CONFIG_CACHE_ENABLED_LABEL"
+            description="COM_ROOMSHARE_CONFIG_CACHE_ENABLED_DESC"
+            class="btn-group btn-group-yesno"
+            default="1"
+        >
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+        <field
+            name="cache_time"
+            type="number"
+            label="COM_ROOMSHARE_CONFIG_CACHE_TIME_LABEL"
+            description="COM_ROOMSHARE_CONFIG_CACHE_TIME_DESC"
+            default="15"
+            min="1"
+            max="1440"
+        />
+
+    </fieldset>
+</config>
